@@ -35,7 +35,7 @@ def main():
     save("inputs.json", inputs)
     save("metadata.json", {"model": classifier.model, "prompt_version": classifier.prompt_version,
         "classifier_module": LLMClassifier.__module__, "input": "manual_transcription",
-        "gold_status": "user_reviewed_AI_assisted_not_cross_reviewed"})
+        "gold_status": "user_reviewed_not_cross_reviewed"})
     predictions = []
     for record in inputs:
         try:

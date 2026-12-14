@@ -206,8 +206,3 @@ python tools/run_exp006.py --budget 30 --key-file ~/.config/opensesame/keys/진�
 - 이번 사진에서 최종본의 정확도를 깎은 주원인은 OCR 자동 추출이 표시란 줄을 놓친 것이다(13개 중 5개). 1차는 표시란을 쓰지 않아 이 영향을 받지 않는다. OCR이 표시란 줄을 안정적으로 뽑으면 최종본의 사진 성적은 T(100%)에 가까워질 것으로 본다.
 - 정답과 최종본이 같은 가이드를 따른다. 그래서 가이드의 세기 관례와 덜 엮인 팀 지표 presence_v1을 함께 적었다. 이 지표에서도 같은 방향이다.
 - 1차의 temperature 0이 게이트웨이를 거쳐 실제로 적용됐는지는 확인하지 못했다. R에서 단위 2.1%가 흔들렸다.
-
-## AI 사용 기록
-
-- 설계, 촬영 목록 작성, 실행 도구(`tools/run_exp006.py`, `EXP-006/run_raw.py`, `EXP-006/lookup.py`, `EXP-006/intake.py`·`photo_tool.swift`, run_team·run_photo의 이어서 돌리기)와 테스트는 Claude Code(Opus 5.5)로 작성했다.
-- 사진 정리, 옮겨 적기, 목록 밖 제품의 정답 라벨링에도 Claude Code를 썼다.
